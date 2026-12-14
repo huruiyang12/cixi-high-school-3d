@@ -1,0 +1,37 @@
+{
+  "慈溪中学.glb": {
+    "sha256": "56b118772ac8c9777194942fcc6f6868b42c9cfd36a00732f096bfeed90f75bb",
+    "bytes": 86927708,
+    "errors": 0,
+    "warnings": 0,
+    "meshTriangles": 419658
+  },
+  "建模资料/室内/教学楼走廊.glb": {
+    "sha256": "4ccf447c5fc41375fd6a930232b2bbc7bc39ad10b3a7862eeb605311172ad5ba",
+    "bytes": 3503824,
+    "errors": 0,
+    "warnings": 0,
+    "meshTriangles": 2724
+  },
+  "建模资料/室内/数学学科教室.glb": {
+    "sha256": "c65a67c84faa03ab0ace81dbb8a540f9e7271147cd93875139fb66c5c540c336",
+    "bytes": 3716400,
+    "errors": 0,
+    "warnings": 0,
+    "meshTriangles": 5300
+  },
+  "建模资料/室内/普通教室.glb": {
+    "sha256": "a1fc74e5b2a2dc0becc8c63b7b6ad7a7a799e711b31eefb5c106f31906356d73",
+    "bytes": 5793016,
+    "errors": 0,
+    "warnings": 0,
+    "meshTriangles": 15084
+  },
+  "建模资料/室内/艺术馆.glb": {
+    "sha256": "761934765e27e16374d26a902164fd1b59e90c3ee4e56903efd1835b84c59963",
+    "bytes": 4633636,
+    "errors": 0,
+    "warnings": 0,
+    "meshTriangles": 24212
+  }
+}

@@ -1,0 +1,465 @@
+{
+  "六月慈中.mp4": {
+    "width": 1920,
+    "height": 1080,
+    "rate": 24.0,
+    "frames": 1904,
+    "duration": 79.333333,
+    "decoded": 1904,
+    "bytes": 36334532
+  },
+  "纯模型环游.mp4": {
+    "width": 1920,
+    "height": 1080,
+    "rate": 24.0,
+    "frames": 1152,
+    "duration": 48.0,
+    "decoded": 1152,
+    "bytes": 44153383
+  },
+  "航迹复飞对照.mp4": {
+    "width": 1920,
+    "height": 720,
+    "rate": 24.0,
+    "frames": 1512,
+    "duration": 63.0,
+    "decoded": 1512,
+    "bytes": 36771713
+  },
+  "慈溪中学校歌.mp4": {
+    "width": 1920,
+    "height": 1080,
+    "rate": 24.0,
+    "frames": 5041,
+    "duration": 210.041667,
+    "decoded": 5041,
+    "bytes": 172391705
+  },
+  "连续帧对照.mp4": {
+    "width": 1920,
+    "height": 720,
+    "rate": 24.0,
+    "frames": 494,
+    "duration": 20.583333,
+    "decoded": 494,
+    "bytes": 10235381
+  },
+  "model_sha256": "56b118772ac8c9777194942fcc6f6868b42c9cfd36a00732f096bfeed90f75bb",
+  "geometry": {
+    "meshes": 116,
+    "materials": 235,
+    "prototype_triangles": 419658,
+    "scene_triangles": 1636875,
+    "trees": 2642,
+    "lotus_leaves": 6858,
+    "blossoms": 88,
+    "vehicles": 128,
+    "counts": {
+      "Turf0": 868,
+      "Rush01": 430,
+      "Turf1": 690,
+      "Rush00": 176,
+      "Turf2": 264,
+      "Rush02": 132,
+      "Lotus06": 32,
+      "Petal01": 24,
+      "Lotus01": 29,
+      "Lotus05": 27,
+      "Lotus07": 42,
+      "Petal00": 23,
+      "Lotus03": 36,
+      "Lotus00": 34,
+      "Petal03": 23,
+      "Petal02": 18,
+      "Lotus04": 29,
+      "Lotus02": 25,
+      "Rush03": 66,
+      "Rush04": 31,
+      "Rush05": 27,
+      "Canopy2_1": 2,
+      "Canopy2_2": 5,
+      "Canopy2_0": 1,
+      "Canopy1_2": 20,
+      "Canopy1_3": 17,
+      "Canopy1_0": 36,
+      "Canopy1_1": 17,
+      "Canopy0_4": 215,
+      "Canopy0_2": 226,
+      "Canopy0_0": 212,
+      "Canopy0_1": 179,
+      "Canopy0_5": 189,
+      "Canopy0_3": 214,
+      "Canopy4_0": 290,
+      "Canopy4_2": 268,
+      "Canopy4_1": 297,
+      "Canopy3_2": 115,
+      "Canopy3_1": 120,
+      "Canopy3_3": 111,
+      "Canopy3_0": 108,
+      "Traffic01": 26,
+      "Traffic03": 5,
+      "Traffic04": 18,
+      "Traffic00": 22,
+      "Traffic02": 19,
+      "Traffic07": 28,
+      "Traffic06": 8,
+      "Traffic05": 2,
+      "SeatRed": 621,
+      "DeskSet": 48,
+      "DeskChair": 48,
+      "PolyDesk1": 12,
+      "PolySeat": 36,
+      "PolyDesk2": 12,
+      "PolyDesk0": 18
+    }
+  },
+  "tour": {
+    "route": [
+      [
+        "文蔚路校园",
+        0.2
+      ],
+      [
+        "慈溪中学南门",
+        7.6
+      ],
+      [
+        "校训石与花箱",
+        15
+      ],
+      [
+        "叠水与草坪",
+        22.4
+      ],
+      [
+        "行政图书楼",
+        29.9
+      ],
+      [
+        "体育游泳馆与艺术楼",
+        37.3
+      ],
+      [
+        "艺术馆 · 毕业典礼",
+        44.8
+      ],
+      [
+        "教学楼群",
+        52.1
+      ],
+      [
+        "教学楼 · 走廊",
+        59.7
+      ],
+      [
+        "普通教室",
+        67.3
+      ],
+      [
+        "数学学科教室",
+        74.8
+      ],
+      [
+        "实验楼球顶",
+        82.1
+      ],
+      [
+        "荷塘与曲桥",
+        89.5
+      ],
+      [
+        "露天剧场与食堂",
+        97
+      ],
+      [
+        "学生公寓",
+        104.4
+      ],
+      [
+        "田径场西看台",
+        111.8
+      ],
+      [
+        "从北侧回望",
+        119.2
+      ],
+      [
+        "文蔚路校园",
+        126.6
+      ]
+    ],
+    "errors": []
+  },
+  "replay": "14 00:16 / 01:05 SRT 相对高度 52.7 m　·　5225 K\n24 00:26 / 01:05 SRT 相对高度 52.7 m　·　5188 K\n41 00:43 / 01:05 SRT 相对高度 52.5 m　·　5206 K\n58 01:00 / 01:05 SRT 相对高度 52.6 m　·　5197 K\n62.7 01:04 / 01:05 SRT 相对高度 52.6 m　·　5405 K\n校训近看\n西侧花箱\n东侧花箱\n荷塘题字\n国旗广场\n双面长椅\n树荫露台\n庭院木廊\n操场围网\n门廊玻璃\n主楼北面\n河岸树影\n林荫步道\n门前叠水\n体育馆正面\n体育馆侧看\n高架西侧\n东南路口\nissues []\n",
+  "walk": {
+    "initial_or_tour_paused": false,
+    "guide_sound": [
+      2.36589,
+      210.023991,
+      false,
+      0.54,
+      false,
+      4
+    ],
+    "seek": [
+      58.779685,
+      210.023991,
+      false,
+      0.28,
+      true,
+      4
+    ],
+    "route0": [
+      "林荫步道",
+      126.03
+    ],
+    "route1": [
+      "主楼广场",
+      43.94
+    ],
+    "route2": [
+      "荷塘东岸",
+      17.88
+    ],
+    "route3": [
+      "曲桥水亭",
+      32.97
+    ],
+    "route4": [
+      "沿河小径",
+      142.0
+    ],
+    "route5": [
+      "南门外",
+      20.16
+    ],
+    "route6": [
+      "校训石前",
+      48.48
+    ],
+    "route7": [
+      "庭院木廊",
+      13.5
+    ],
+    "route8": [
+      "国旗广场",
+      19.96
+    ],
+    "fps": 60.08812924859067,
+    "errors": []
+  },
+  "interiorUI": {
+    "normalFile": [
+      false,
+      1.021326,
+      true
+    ],
+    "afterTap": [
+      false,
+      1.697228,
+      true
+    ],
+    "stops": 17,
+    "views": 20,
+    "manualPause": true,
+    "walks": 9,
+    "details": 18,
+    "allowed": [
+      false,
+      0.695373,
+      true
+    ],
+    "errors": []
+  },
+  "evidence": {
+    "items": 22,
+    "calibratedSlider": true,
+    "detailLink": true,
+    "widths": [
+      320,
+      390,
+      720,
+      980,
+      1366
+    ],
+    "errors": []
+  },
+  "audioFallback": {
+    "test": "Simulated NotAllowedError before the first trusted pointer event",
+    "before": [
+      true,
+      0,
+      true
+    ],
+    "after": [
+      false,
+      0.637089,
+      false
+    ]
+  },
+  "comparison": {
+    "pairs": 32,
+    "references": 19,
+    "deep_link_walk": true,
+    "end_and_restart_audio": true,
+    "errors": []
+  },
+  "recording": {
+    "original": {
+      "seconds": 210.0239909297052,
+      "packets": 9047,
+      "sha": "efe935f94833fbcd76332a6bfcd6df64e2eb5d6061a2d7a2039eb402dc93612f",
+      "rate": 44100
+    },
+    "film": {
+      "seconds": 210.0239909297052,
+      "packets": 9047,
+      "sha": "efe935f94833fbcd76332a6bfcd6df64e2eb5d6061a2d7a2039eb402dc93612f",
+      "rate": 44100
+    },
+    "bytes": 6759302,
+    "sourceSHA256": "a24584d6a199fbe71d5880b59a435894680eeb5870434f0165ca8c17b1cb1c19",
+    "separate": true,
+    "embedded": true,
+    "glbSync": true,
+    "samples": 9262058,
+    "peak": 0.6327345371246338,
+    "rms_dbfs": -22.64193167233718
+  },
+  "movement": {
+    "before": {
+      "highway": {
+        "count": 120,
+        "meanDelta": 0.9818,
+        "meanJitter": 0.88,
+        "hotFraction": 0.0142825,
+        "largeFlashFrames": 16,
+        "peakWidth": 960,
+        "peakFrame": 95
+      },
+      "nearpond": {
+        "count": 60,
+        "meanDelta": 0.4493,
+        "meanJitter": 0.41,
+        "hotFraction": 0.0009754,
+        "largeFlashFrames": 0,
+        "peakWidth": 44,
+        "peakFrame": 26
+      },
+      "aerial": {
+        "count": 65,
+        "meanDelta": 1.4745,
+        "meanJitter": 0.9164,
+        "hotFraction": 0.0030464,
+        "largeFlashFrames": 0,
+        "peakWidth": 36,
+        "peakFrame": 58
+      },
+      "lakeside": {
+        "count": 72,
+        "meanDelta": 1.0441,
+        "meanJitter": 0.7953,
+        "hotFraction": 0.0033142,
+        "largeFlashFrames": 0,
+        "peakWidth": 71,
+        "peakFrame": 39
+      },
+      "bank": {
+        "count": 65,
+        "meanDelta": 0.6376,
+        "meanJitter": 0.4902,
+        "hotFraction": 0.0002602,
+        "largeFlashFrames": 0,
+        "peakWidth": 11,
+        "peakFrame": 7
+      },
+      "still": {
+        "count": 57,
+        "meanDelta": 0.4065,
+        "meanJitter": 0.3683,
+        "hotFraction": 0.0001515,
+        "largeFlashFrames": 0,
+        "peakWidth": 14,
+        "peakFrame": 16
+      },
+      "walk": {
+        "count": 55,
+        "meanDelta": 2.2251,
+        "meanJitter": 1.7498,
+        "hotFraction": 0.0158461,
+        "largeFlashFrames": 0,
+        "peakWidth": 132,
+        "peakFrame": 5
+      }
+    },
+    "final": {
+      "highway": {
+        "count": 120,
+        "meanDelta": 0.3259,
+        "meanJitter": 0.2558,
+        "hotFraction": 0.0051976,
+        "largeFlashFrames": 0,
+        "peakWidth": 39,
+        "peakFrame": 1
+      },
+      "nearpond": {
+        "count": 60,
+        "meanDelta": 0.019,
+        "meanJitter": 0.0111,
+        "hotFraction": 0.0001041,
+        "largeFlashFrames": 0,
+        "peakWidth": 13,
+        "peakFrame": 8
+      },
+      "aerial": {
+        "count": 65,
+        "meanDelta": 0.8394,
+        "meanJitter": 0.3069,
+        "hotFraction": 0.0001937,
+        "largeFlashFrames": 0,
+        "peakWidth": 10,
+        "peakFrame": 1
+      },
+      "lakeside": {
+        "count": 72,
+        "meanDelta": 0.5946,
+        "meanJitter": 0.2469,
+        "hotFraction": 0.0008203,
+        "largeFlashFrames": 0,
+        "peakWidth": 59,
+        "peakFrame": 56
+      },
+      "bank": {
+        "count": 65,
+        "meanDelta": 0.0298,
+        "meanJitter": 0.0195,
+        "hotFraction": 8e-07,
+        "largeFlashFrames": 0,
+        "peakWidth": 5,
+        "peakFrame": 8
+      },
+      "still": {
+        "count": 57,
+        "meanDelta": 0.01,
+        "meanJitter": 0.0058,
+        "hotFraction": 1.3e-06,
+        "largeFlashFrames": 0,
+        "peakWidth": 5,
+        "peakFrame": 23
+      },
+      "walk": {
+        "count": 55,
+        "meanDelta": 1.9027,
+        "meanJitter": 1.0716,
+        "hotFraction": 0.014803,
+        "largeFlashFrames": 0,
+        "peakWidth": 157,
+        "peakFrame": 43
+      }
+    }
+  },
+  "gltfIssues": [
+    0,
+    0
+  ]
+}

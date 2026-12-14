@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#102728">
+<title>慈溪中学 · 二〇二二年六月</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#112124;color:#fff;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;-webkit-font-smoothing:antialiased}body{--mint:#b4f3d6;--page:clamp(22px,3.35vw,68px);--line:#ffffff3b;user-select:none}canvas,#pins,#shade,#fader,#splash{position:absolute;inset:0;width:100%;height:100%}canvas{display:block;cursor:grab;outline:none}canvas:active{cursor:grabbing}#shade{pointer-events:none;background:linear-gradient(180deg,rgba(4,17,20,.55),rgba(4,17,20,.17) 10%,transparent 21%,transparent 62%,rgba(4,15,18,.33) 76%,rgba(4,16,19,.89) 100%)}button{cursor:pointer;color:inherit;border:none;background:none;font:inherit;padding:0;letter-spacing:.04em;white-space:nowrap;transition:background .18s,color .18s,transform .18s}button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--mint);outline-offset:4px}button:active{transform:scale(.97)}button:disabled{opacity:.45}svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.72;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}article,header,section,nav,footer{position:absolute}#pins,#fader{pointer-events:none}#fader{background-size:100% 100%;opacity:0;z-index:1}header{inset:clamp(21px,4vh,43px) var(--page) auto;display:flex;align-items:center;justify-content:space-between;z-index:5}
+.serif,h1,h2,h3{font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif}h1,h2,h3,p{margin:0}
+#brand{display:flex;align-items:center;gap:15px;text-shadow:0 2px 12px #0007;text-align:left}
+#brand>svg{width:48px;height:43px;stroke-width:1.35;filter:drop-shadow(0 1px 3px #0005)}
+h1{font-size:27px;font-weight:700;line-height:1.15;letter-spacing:.16em}
+#brand small{display:block;font-size:10px;letter-spacing:.23em;margin-top:7px;color:#f0f5f3;font-weight:500}
+.pill{display:flex;align-items:center;gap:2px;padding:5px;background:#0a1b20a6;border:1px solid #ffffff36;box-shadow:0 3px 22px #0811101a;backdrop-filter:blur(17px) saturate(1.3);-webkit-backdrop-filter:blur(17px) saturate(1.3);border-radius:27px}
+.pill button,.ico{height:36px;display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;font-weight:500;padding:0 14px;border-radius:22px}
+.pill button:hover,.ico:hover,.tools button:hover{background:#ffffff29}.pill .small{padding:0;width:37px}
+.pill svg{width:17px;height:17px}.pill button[aria-pressed=true],#mode{color:var(--mint)}
+.sep{background:#ffffff35;width:1px;margin:0 4px;height:16px}#typeSelect{position:relative}#typeSelect button>svg:last-child{width:13px}
+.pop{position:absolute;right:0;top:calc(100% + 15px);width:246px;background:rgba(10,29,32,.96);padding:6px;border:1px solid #fff3;border-radius:17px;box-shadow:0 12px 50px #0004}
+.pop button{display:block;text-align:left;border-radius:11px;padding:12px 14px;height:auto;width:100%;font-size:14px}.pop button span{display:block;font-size:11px;color:#d4dbda;margin-top:6px;font-weight:400}
+#modeMenu [aria-pressed=true]{background:#b4f3d612}
+#pbar{position:absolute;left:0;bottom:0;height:3px;width:0%;background:var(--mint)}
+#pins{z-index:2}.pin{pointer-events:all;position:absolute;top:0;left:0;display:flex;flex-direction:column;align-items:center;transform:translate(-50%,-100%);font-size:13px;font-weight:500;filter:drop-shadow(0 2px 4px #08171a52);will-change:left,top}
+.pin em{font-style:normal;line-height:29px;display:block;padding:0 13px;border:1px solid #ffffff69;background:#112124be;backdrop-filter:blur(10px);border-radius:5px;transition:all .2s;letter-spacing:.08em}
+.pin i{height:21px;width:1px;background:#fffc}.pin b{background:#fff;width:7px;height:7px;border-radius:50%;box-shadow:0 0 0 4px #ffffff45;border:1px solid #17323422}
+.pin:hover em,.pin:focus-visible em{background:#c3f2df;color:#0b2827;transform:translateY(-3px)}
+.pin:hover b{background:var(--mint);box-shadow:0 0 0 5px #b4f3d64f}
+.tools{right:var(--page);top:49%;transform:translateY(-50%);z-index:3;display:flex;flex-direction:column;gap:2px;border-radius:23px;padding:4px}
+.tools button{width:36px;padding:0}.tools .sep{width:18px;height:1px;margin:2px}
+footer{bottom:0;left:0;right:0;padding:0 var(--page) clamp(24px,4.6vh,54px);z-index:3;pointer-events:none}
+footer button,.deck,footer nav{pointer-events:auto}
+#overview{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:clamp(24px,4.4vh,52px)}
+#copy{max-width:62%;text-shadow:0 1px 15px #0008}.count{display:flex;align-items:center;gap:11px;color:var(--mint);font:600 12px ui-monospace,"SF Mono",monospace;letter-spacing:.13em}.count:after{content:'';display:block;width:43px;height:1px;background:currentColor}
+h2{letter-spacing:.092em;font-size:clamp(31px,3.1vw,54px);line-height:1.27;margin:8px 0 10px;font-weight:600}
+#caption{color:#f3f5f3;letter-spacing:.06em;font-size:clamp(13px,1.05vw,16px);line-height:1.7}
+.deck{display:flex;gap:12px;align-items:center}
+.deck button{display:flex;align-items:center;justify-content:center;font-size:14px;gap:9px;font-weight:550;height:48px;background:#0c1e21a6;border:1px solid #ffffff63;backdrop-filter:blur(14px);border-radius:30px;width:48px}
+.deck button:hover{background:#ffffff38}
+#play{width:auto;background:var(--mint);color:#102c27;padding:0 26px;border-color:transparent;font-size:15px;box-shadow:0 5px 20px #09231c47;letter-spacing:.09em}
+#play:hover{background:#e1fff0;transform:translateY(-2px)}
+#play svg{width:17px;height:17px;stroke-width:1.2;fill:currentColor}
+nav{position:relative;display:flex;align-items:start;justify-content:space-between;gap:4px}
+nav:before,#played{content:'';position:absolute;top:6px;height:1px;left:0;right:0;background:#ffffff42;pointer-events:none}
+#played{background:var(--mint);right:auto}
+.step{position:relative;font-size:13px;color:#e1e6e6;line-height:1.62;display:flex;flex-direction:column;align-items:center;gap:11px;text-shadow:0 1px 7px #0009;padding:0 4px}
+.step i{display:grid;height:13px;place-items:center}
+.step i:before{content:'';width:6px;height:6px;background:#b0b8b6;border-radius:100%;transition:all .25s}
+.step:hover,.step.on{color:var(--mint)}.step.on i:before,.step:hover i:before{background:var(--mint);width:9px;height:9px;box-shadow:0 0 0 4px #b4f3d639}
+#source{position:absolute;right:var(--page);bottom:calc(clamp(24px,4.6vh,54px) + clamp(24px,4.4vh,52px) + 104px);font:11px ui-monospace,monospace;color:#edf5f3cf;letter-spacing:.045em;text-shadow:0 1px 5px #000}
+#splash{background:linear-gradient(135deg,#17272a,#0c1617);z-index:12;display:grid;place-items:center;text-align:center;transition:opacity .48s;pointer-events:auto}
+#splash img{width:100%;height:100%;object-fit:cover;position:absolute;opacity:.34}#splash div{position:relative}#splash h3{font-size:40px;letter-spacing:.23em;margin-bottom:22px}#splash p{font-size:13px;letter-spacing:.22em}#splash i{display:block;width:136px;margin:26px auto 0;height:1px;background:linear-gradient(90deg,transparent,#bff5dd,transparent);animation:pulse 1.2s infinite alternate}
+@keyframes pulse{0%{opacity:.15;transform:scaleX(.25)}100%{opacity:1}}
+#compareBar{position:absolute;inset:0;pointer-events:none;z-index:4}#handle{position:absolute;top:0;bottom:0;left:50%;width:2px;background:white;box-shadow:0 0 8px #0005}
+#handle span{width:42px;height:42px;position:absolute;top:50%;left:50%;border-radius:50%;background:white;color:#172428;display:grid;place-items:center;transform:translate(-50%,-50%)}
+#range{pointer-events:auto;position:absolute;top:16%;height:55%;width:100%;margin:0;opacity:0;cursor:ew-resize}
+.chip{position:absolute;top:18%;background:#0c1e21ba;border:1px solid #fff4;padding:8px 15px;border-radius:30px;font-size:13px;letter-spacing:.09em}.chip.left{left:var(--page)}.chip.right{right:var(--page)}
+#quit{display:none}
+dialog{color:white;padding:26px 30px 30px;background:#132326f5;border:1px solid #fff3;border-radius:22px;width:min(450px,91vw);max-height:85vh;box-shadow:0 14px 80px #0006}
+dialog::backdrop{background:#08171988;backdrop-filter:blur(5px)}dialog h3{font-size:25px;font-weight:550;letter-spacing:.09em;margin-bottom:17px}dialog .ico{position:absolute;right:15px;top:17px}
+dialog p,dialog li{margin:10px 0;color:#d9e2df;font-size:14px;line-height:1.8;letter-spacing:.04em}dialog a{color:var(--mint);text-decoration:none}dialog hr{border:0;border-bottom:1px solid #fff2;margin:18px 0}dialog strong{color:var(--mint);font-weight:500}
+[hidden],.clean header,.clean .tools,.clean footer,.clean #pins,.clean #shade,.compare #pins,.compare #mode,.compare #labels,.compare .tools,.compare #overview .deck,.compare #pbar{display:none!important}
+.clean #quit{display:flex;position:absolute;top:15px;right:20px;z-index:8;background:#1118;opacity:0}.clean #quit:hover,.clean.cursor #quit,.clean #quit:focus-visible{opacity:1}
+@media(max-width:1000px){.step{font-size:11px;letter-spacing:0}.pill button{padding:0 10px}.tools button{padding:0}#brand{gap:10px}#brand>svg{width:39px}.deck{gap:8px}.deck button{height:43px;width:43px}#play{padding:0 18px}#copy{max-width:57%}}
+@media(max-width:780px),(max-height:500px){
+body{--page:18px}header{top:max(env(safe-area-inset-top),16px)}header .pill{padding:3px}#brand>svg{width:30px;height:32px}h1{font-size:21px}#brand small{font-size:8px;letter-spacing:.12em;margin-top:4px}#brand{gap:6px}header .pill button,header .pill .small{width:33px;height:34px;padding:0}header .pill .sep,header .pill button .hide,#mode>svg:last-child,#full{display:none}.pin em{font-size:12px;line-height:25px;padding:0 8px}.pin i{height:15px}
+.tools{padding:3px;right:13px}.tools button{height:34px;width:32px}.pop{position:fixed;right:16px;top:66px}header .pill .pop button{width:100%;height:auto;padding:12px}
+#shade{background:linear-gradient(180deg,#0613198f,transparent 20%,transparent 54%,#081318cf 95%)}.count{font-size:10px}h2{margin:6px 0 4px;font-size:28px}#source{display:none}#caption{font-size:12px;max-width:88vw}#overview{gap:15px;margin-bottom:20px;align-items:start;flex-direction:column}#copy{max-width:96%}.deck{gap:10px}footer{padding-bottom:max(env(safe-area-inset-bottom),22px)}.deck button{height:40px;width:40px}#play{font-size:14px}.step span{display:none}.step{width:20px}.step.on span{display:none}.step i:before{width:5px;height:5px}.clean #quit{opacity:.76}
+}
+@media(max-height:550px){#overview{flex-direction:row;align-items:center;margin-bottom:10px}#copy{max-width:56%}#caption{display:none}.tools{top:47%}h2{font-size:24px}footer{padding-bottom:13px}.pop{top:58px}.step span{display:block}.step{width:auto;font-size:10px;gap:4px}.step.on span{display:block}}
+@media(max-width:360px){#brand>svg{display:none}#brand h1{font-size:17px}.step span{display:none!important}}
+#visitor{position:relative}#vmenu{width:170px;top:0;right:calc(100% + 18px);padding:7px}#vmenu button{width:100%;text-align:left;padding:12px 16px;display:block}
+#trackbar{z-index:4;left:var(--page);right:var(--page);bottom:4vh}
+#flightHead,#flightOps{display:flex;align-items:center;gap:14px}
+#flightHead{justify-content:space-between;margin-bottom:18px;text-shadow:0 2px 18px #0009}
+#plot{height:128px;width:92px;background:#00191b91;border-radius:13px;color:#d5fdea}
+#ftime{flex:1;min-width:35px;height:4px;cursor:pointer;accent-color:var(--mint);margin:8px 0}
+#telem,#tstamp{font:13px ui-monospace,monospace;letter-spacing:.05em;font-variant-numeric:tabular-nums}
+#flightOps button{padding:0 8px}#ftoggle{background:var(--mint);width:38px;color:#102822}#ftoggle svg{fill:currentColor;width:15px}
+.flying .tools,.flying footer,.flying #labels,.flying #typeSelect,.flying header .sep,.flying #compare,.compare #replay,.clean #trackbar{display:none!important}
+@media(max-width:780px){#flightOps{gap:8px}.skip{display:none}#tstamp{font-size:11px}#plot{height:95px;width:70px}#telem{font-size:11px}#vmenu{top:-56px}#brand small{white-space:nowrap}}
+@media(max-width:405px){#brand>svg{display:none}.pill{gap:0}header .pill button,header .pill .small{width:30px}h1{font-size:19px}}
+#soundPanel{position:absolute;top:clamp(94px,11vh,135px);right:var(--page);width:min(316px,92vw);border:1px solid #f4fff93d;padding:18px 18px 12px;background:#0d2223f2;border-radius:19px;box-shadow:0 12px 44px #09181755;backdrop-filter:blur(17px);z-index:9}
+.soundRow{display:flex;gap:8px;align-items:center}.soundRow small{display:block;font-size:11px;color:var(--mint);letter-spacing:.1em}#soundPanel b{font-size:20px;letter-spacing:.11em}.soundRow label{margin-left:auto;display:flex}.soundRow svg{width:17px;height:17px}
+#soundPanel .ico{padding:0;width:32px}#songPlay,#walkGo{background:var(--mint);color:#123432;width:40px!important;height:40px}#songPlay{margin-right:5px}#songPlay svg,#walkGo svg{width:16px;fill:currentColor}#soundClose{margin-left:auto}.stamps{font:12px ui-monospace,monospace;color:#ccd6d1;justify-content:space-between;margin-bottom:8px}
+#onfoot input,#soundPanel input{accent-color:#adedd0;cursor:pointer;height:5px;min-width:20px}#gain{width:97px}#songSeek{width:100%;margin:20px 0 10px}#songLoop[aria-pressed=true]{color:var(--mint);background:#affad91a}
+#music.singing>svg{display:none}.bars{display:none;width:17px;height:16px;align-items:center;justify-content:space-between}.bars i{display:block;width:2px;background:var(--mint);height:9px;border-radius:1px;animation:bounce .68s infinite alternate ease-in-out}.bars i:nth-child(2){animation-delay:-.25s}.bars i:nth-child(3){animation-delay:-.41s}.bars i:nth-child(4){animation-delay:-.55s}.singing .bars{display:flex}@keyframes bounce{from{height:4px}to{height:16px}}
+#onfoot{left:var(--page);right:var(--page);bottom:5vh;z-index:4;text-shadow:0 2px 10px #000b}#wtop,#wcontrols{display:flex;gap:18px;align-items:center}#wselect{color:white;cursor:pointer;background:#112829cf;padding:9px 17px;border:1px solid #fff5;border-radius:11px;font:600 26px "Songti SC",serif;letter-spacing:.13em}#wselect option{background:#112829}#wtop{margin:13px 0 22px}#walkTip{font-size:13px;letter-spacing:.09em}#wpath{flex:1}#wcontrols span{font:13px ui-monospace,monospace}#wcontrols button{padding:0 9px}
+.walking .tools,.walking footer,.walking #pins,.walking #labels,.walking #typeSelect,.walking .sep,.walking #replay,.walking #compare,.flying #walk,.compare #walk,.clean #onfoot,.clean #soundPanel{display:none!important}.walking canvas{touch-action:none;cursor:grab}
+@media(max-width:1130px){#walk .hide,#replay .hide{display:none}header .pill button{padding-left:9px;padding-right:9px}}
+@media(max-width:877px){header .pill button{width:34px;padding:0}header .pill .hide,#mode>svg:last-child{display:none}header .sep{display:none}}
+@media(max-width:780px),(max-height:525px){#soundPanel{top:68px}#wtop{margin:9px 0 16px}#wselect{font-size:19px;padding:6px}#wcontrols{gap:7px}#wcontrols span{font-size:11px}#walkTip{font-size:0}#walkTip:after{content:'拖动环视 · 滑动进度条移动';font-size:11px}#walkGo{width:34px!important;height:34px}#wcontrols button{padding:0 4px}#onfoot{bottom:4vh}}
+@media(max-width:466px){#brand>svg{display:none}header{left:12px;right:12px}#brand h1{font-size:18px}#brand small{letter-spacing:.02em}header .pill button,header .pill .small{width:30px}.pill{gap:0}}
+@media(max-width:364px){header .pill button,header .pill .small{width:26px}#brand h1{font-size:16px}#brand small{font-size:7px}}
+
+#interiors{position:relative}#roomMenu{width:223px;left:-15px;right:auto}
+#subviews{z-index:3;left:50%;top:clamp(88px,12.8vh,137px);transform:translateX(-50%);max-width:94%;gap:2px;padding:4px;overflow:auto;scrollbar-width:none}
+#subviews button{height:32px;font-size:13px;padding:0 16px}
+#subviews button[aria-pressed=true]{background:#c5f1de;color:#173129}
+#vmenu{max-height:min(60vh,541px);top:-23vh;overflow-y:auto;overscroll-behavior:contain;width:178px;scrollbar-color:#aacaba6b transparent;scrollbar-width:thin}
+#vmenu button{padding:10px 15px}
+#notice{position:absolute;left:var(--page);top:clamp(84px,11.9vh,126px);z-index:3;color:#edfff8;font-size:12px;letter-spacing:.05em;border-radius:19px;padding:8px 14px;background:#0b2529b3;backdrop-filter:blur(15px);box-shadow:0 4px 17px #02111024}
+.clean #subviews,.clean #notice,.compare #subviews,.compare #interiors,.walking #subviews,.flying #subviews,.indoors #typeSelect,.indoors #labels,.indoors #compare,.indoors header .sep:last-of-type{display:none!important}
+.indoors canvas{touch-action:none}
+.indoors #source{color:#f2fff7}
+@media(max-width:1180px){header .pill button{padding:0 9px}header #compare .hide,header #labels .hide{display:none}}
+@media(max-width:980px){header .pill .sep,.pill #walk .hide,.pill #replay .hide{display:none}#brand svg{width:32px}#brand h1{font-size:23px}.step{font-size:11px;padding:0 2px}}
+@media(max-width:780px),(max-height:500px){
+ #roomMenu{left:0;right:auto;width:205px;top:48px;position:absolute;max-height:67vh;overflow:auto}
+ #subviews{top:72px;gap:0}#subviews button{height:29px;padding:0 10px;font-size:12px}
+ #notice{top:73px;font-size:11px;padding:6px 10px}#notice:has(+ #subviews:not([hidden])){top:118px}
+ #vmenu{position:absolute;top:-22vh;right:calc(100% + 10px);max-height:53vh}
+ header .pill button,header .pill .small{padding:0}
+}
+@media(max-width:520px){.indoors #subviews:has(button:nth-child(7)){display:grid;grid-template-columns:repeat(4,1fr);border-radius:19px;width:247px}.indoors #subviews:has(button:nth-child(7)) button{padding:0 4px}#roomMenu{left:-39px}header .pill button,header .pill .small{width:29px}header .pill{gap:0}#brand small{font-size:7.4px}#subviews button{padding:0 8px}}
+@media(max-width:398px){#brand small{display:none}#brand h1{font-size:17px;letter-spacing:.06em}header .pill button,header .pill .small{width:27px}.pill #music .bars{display:none}#subviews button{padding:0 7px}}
+@media(max-width:354px){header .pill button,header .pill .small{width:25px}header .pill svg{width:15px}#subviews button{padding:0 5px}}
+
+.onaxis #copy{position:fixed;top:clamp(84px,12vh,136px);left:var(--page);width:28%;text-shadow:0 1px 7px #112125}
+.onaxis #overview{justify-content:flex-end}
+.onaxis h2{font-size:clamp(22px,2.1vw,32px);margin:5px 0 6px}
+.onaxis #shade{background:linear-gradient(160deg,#0b212aad,transparent 37%),linear-gradient(180deg,#1128294f,transparent 34%,transparent 79%,#08181aae)}
+.onaxis #notice{display:none}
+@media(max-width:1000px){.onaxis #copy{top:152px;width:32%}.onaxis #caption{font-size:12px}}
+@media(max-width:780px){.onaxis #copy{top:127px;width:90%}.onaxis #overview{align-items:end;flex-direction:row}.onaxis #shade{background:linear-gradient(180deg,#0a1921ab 3%,#10262a5e 20%,transparent 38%,transparent 73%,#061921a6)}}
+@media(max-height:520px){.onaxis #copy{top:64px;width:25%}.onaxis h2{font-size:19px}}
+</style>
+</head>
+<body>
+<div id="shade"></div><div id="fader"></div><div id="pins"></div>
+<header>
+<button id="brand" title="返回全景" aria-label="慈溪中学，返回全景">
+<svg viewBox="0 0 48 44" aria-hidden="true"><path d="M2 40h44M6 40V16h7M42 40V16h-7M3 16h12V8h18v8h12M11 8h26L31 4H17zM14 40V17h20v23M18 39V23l3-3h6l3 3v16M21 14h6M10 21v14m28-14v14M17 40h14M4 13h7m26 0h7"/></svg>
+<div><h1>慈溪中学</h1><small>2022.06.24　·　文蔚路</small></div></button>
+<div class="pill">
+<button id="music" aria-label="校歌" aria-pressed="false" aria-expanded="false" aria-controls="soundPanel" title="播放和控制校歌"><i data-i="music"></i><span class="hide">校歌</span><b class="bars"><i></i><i></i><i></i><i></i></b></button>
+<div class="sep"></div>
+<div id="interiors"><button id="indoor" title="室内导览" aria-label="室内导览" aria-expanded="false" aria-pressed="false" aria-controls="roomMenu"><i data-i="indoor"></i><span class="hide">室内</span></button><div class="pop" id="roomMenu" hidden></div></div>
+<button id="walk"  aria-label="步行预览" aria-pressed="false" title="步行预览 G"><i data-i="walk"></i><span class="hide">步行预览</span></button>
+<button id="replay" aria-label="航迹复飞" aria-pressed="false" title="沿 DJI_0154 的 SRT 轨迹复飞 R"><i data-i="flight"></i><span class="hide">航迹复飞</span></button>
+<div class="sep"></div><div id="typeSelect">
+<button id="mode" title="渲染模式" aria-label="渲染模式" aria-haspopup="true" aria-expanded="false"><i data-i="layers"></i><span class="hide">航拍融合</span><i data-i="chevron"></i></button>
+<div id="modeMenu" class="pop" hidden>
+<button data-mode="0" aria-pressed="true">航拍融合<span>靠近原机位时叠加实拍纹理</span></button>
+<button data-mode="1" aria-pressed="false">三维模型<span>仅显示模型自带的固定贴图</span></button>
+<button data-mode="2" aria-pressed="false">建筑白模<span>隐藏植被和贴图，查看结构</span></button>
+</div></div>
+<div class="sep"></div>
+<button id="labels" title="显示或隐藏地标 L" aria-pressed="true" aria-label="地标标签"><i data-i="pin"></i><span class="hide">标签</span></button>
+<button id="compare" title="原片对照 C" aria-pressed="false" aria-label="原片对照"><i data-i="split"></i><span class="hide">原片对照</span></button><div class="sep"></div>
+<button class="small" id="about" aria-label="操作和制作说明" title="操作和制作说明"><i data-i="help"></i></button>
+<button class="small" id="full" aria-label="全屏" title="全屏 F"><i data-i="full"></i></button>
+</div>
+</header>
+<section class="pill tools" aria-label="相机控制">
+<div id="visitor"><button id="views" aria-label="细部机位" title="细部机位" aria-expanded="false"><i data-i="camera"></i></button><div id="vmenu" class="pop" hidden></div></div><div class="sep"></div>
+<button id="home" aria-label="全景" title="返回全景 H"><i data-i="home"></i></button><div class="sep"></div>
+<button id="plus" aria-label="放大" title="放大"><i data-i="plus"></i></button>
+<button id="minus" aria-label="缩小" title="缩小"><i data-i="minus"></i></button>
+<div class="sep"></div><button id="clean" aria-label="隐藏界面" title="纯净画面 I"><i data-i="eye"></i></button>
+</section>
+<audio id="anthem" preload="auto" autoplay playsinline></audio>
+<button id="notice" hidden>轻触开启校歌</button>
+<section id="subviews" aria-label="本站视角" class="pill" hidden></section>
+<section id="soundPanel" hidden aria-label="校歌播放器">
+<div class="soundRow"><button id="songPlay" title="播放或暂停" class="ico"><i data-i="play"></i></button><div><b class="serif">慈溪中学校歌</b><small id="songState">录音原声</small></div><button id="soundClose" class="ico" title="收起校歌播放器" aria-label="收起校歌播放器"><i data-i="close"></i></button></div>
+<input id="songSeek" type="range" aria-label="校歌播放位置" value="0" min="0" max="211" step=".1">
+<div class="soundRow stamps"><span id="songNow">00:00</span><span id="songDur">03:30</span></div>
+<div class="soundRow"><button class="ico" id="songHome" aria-label="从头播放" title="从头播放"><i data-i="restart"></i></button><button class="ico" id="songLoop" aria-label="循环校歌" title="循环校歌" aria-pressed="false"><i data-i="loop"></i></button><label for="gain"><i data-i="volume"></i></label><input id="gain" value="54" min="0" max="100" type="range" aria-label="校歌音量"></div>
+</section>
+<section id="onfoot" hidden>
+<div class="count">步行预览　/　视点高度 1.65 m</div>
+<div id="wtop"><select id="wselect" aria-label="选择步行路线"></select><span id="walkTip">拖动环视　W / S 前后　A / D 横移</span></div>
+<div id="wcontrols">
+<button id="walkGo" class="ico" aria-label="暂停步行" title="自动步行"><i data-i="pause"></i></button>
+<button id="facePath" class="ico" aria-label="视线回正" title="视线回正 H"><i data-i="orient"></i></button>
+<span id="wpos"></span>
+<input type="range" id="wpath" min="0" value="0" aria-label="步行位置">
+<span id="wlen"></span>
+<button class="ico" id="leaveWalk" aria-label="退出步行" title="退出步行"><i data-i="close"></i></button>
+</div></section>
+<div id="compareBar" hidden><span class="chip left">航拍原帧</span><span class="chip right">三维模型</span>
+<div id="handle"><span><i data-i="arrows"></i></span></div><input type="range" id="range" min="0" max="1000" value="500" aria-label="原片和模型分界线"></div>
+<button id="quit" class="ico">显示界面</button>
+<section id="trackbar" hidden>
+<div id="flightHead"><div><div class="count">DJI_0154　/　三维复飞</div><h2 id="tname"></h2><div id="telem"></div></div>
+<svg id="plot" viewBox="0 0 104 146" aria-label="飞行轨迹"><rect x="21" y="24" width="49" height="90" rx="24" fill="none" stroke-width="1" opacity=".57"/><rect x="16" y="34" width="4" height="68" opacity=".46" fill="white"/><path id="trace" stroke="currentColor"/><circle id="marker" r="3.2" fill="#b4f3d6" stroke="white"/></svg></div>
+<div id="flightOps">
+<button class="ico" id="ftoggle" aria-label="暂停复飞"></button>
+<button class="ico skip" id="skipBack" aria-label="后退五秒"><i data-i="prev"></i></button>
+<input type="range" id="ftime" min="0" max="6300" value="0" aria-label="调整飞行时间">
+<button class="ico skip" id="skipFwd" aria-label="前进五秒"><i data-i="next"></i></button>
+<span id="tstamp"></span><button class="ico" id="exitFly" aria-label="退出复飞"><i data-i="close"></i></button>
+</div></section>
+<footer>
+<div id="overview">
+<div id="copy" aria-live="polite"><div class="count" id="count"></div><h2 id="place"></h2><p id="caption"></p></div>
+<div class="deck">
+<button id="prev" title="上一站 ←" aria-label="上一站"><i data-i="prev"></i></button>
+<button id="play"><i data-i="play"></i>一键导览</button>
+<button id="next" title="下一站 →" aria-label="下一站"><i data-i="next"></i></button>
+</div>
+</div>
+<div id="source"></div>
+<nav id="route" aria-label="导览路线"><div id="played"></div></nav><div id="pbar"></div>
+</footer>
+<dialog id="help"><button class="ico" id="close" aria-label="关闭"><i data-i="close"></i></button><h3>走进慈中</h3>
+<p><strong>校歌</strong> 可独立播放，支持进度、音量和循环。进入时尝试自动播放。浏览器限制声音时，首次点击或按键后自动开始。手动暂停后不会因切换站点重新播放。</p>
+<p><strong>室内导览</strong> 选择艺术馆、教学楼走廊、普通教室或数学学科教室。上方可切换观察位置，拖动环视，滚轮调整视野，按 Esc 返回室外。空间和陈设依据不同时期的照片与视频推定。</p>
+<p><strong>校训石</strong> 选择西侧或东侧花箱查看社会主义核心价值观。荷塘站可切到木栏题字“家国担当，世界责任”。</p>
+<p><strong>步行预览</strong> 或 G 可进入九段室外路线。选择路线后会自动前行。拖动环视，W / S 前后，A / D 小幅横移，滚轮或进度条调节位置。空格暂停或继续，H 回正，Esc 退出。这是沿路线的体验，活动范围限于处理过的步道。</p>
+<p>点击 <strong>航迹复飞</strong> 或按 R，沿 DJI_0154 视频的第 2 至 65 秒飞行。轨迹使用 SRT 与画面解算结果，显示字幕的相对高度。右侧相机按钮可查看 18 个细部机位。</p><p>沿下方路线选站，或点击校园上方的地标。<strong>一键导览</strong>从当前站开始，环游一周后停在全景。拖动可随时接管镜头。</p>
+<p>左键旋转，右键平移，滚轮缩放。触屏可单指旋转，双指平移或缩放。按空格播放或暂停，方向键切换站点，H 回全景，I 隐藏界面，Esc 返回。</p>
+<hr>
+<p><strong>2022 年 6 月 24 日</strong>　根据当天的 DJI 视频重建。默认使用三维模型，含实拍提取的固定材质和程序化几何。航拍融合按深度投射原帧，离开参考视角后逐步淡出。</p>
+<p>“原片对照”会将相机重置到本站，左边显示校正畸变并调色的航拍帧，右边只用三维模型。底部注明估算的近景机位。楼背、遮挡区、植被和校外街景为近似重建。</p>
+<p><a href="2022影像考证.html" target="_blank" rel="noopener">影像考证 ↗</a>　<a href="慈溪中学校歌.mp4" target="_blank" rel="noopener">校歌影片 ↗</a>　<a href="https://www.cxms.net/dsj/" target="_blank" rel="noopener">学校大事记 ↗</a>　<a href="https://www.sohu.com/a/920950280_121123914" target="_blank" rel="noopener">校园设计资料 ↗</a></p>
+</dialog>
+<div id="splash"><img alt="" src="POSTER_URL"><div><h3>慈溪中学</h3><p>正在载入校园模型</p><i></i></div></div>
+<!--ASSETS-->
+</body></html>
